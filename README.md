@@ -162,15 +162,6 @@ streamlit run app.py
 
 The application will open in your browser.
 
-## 🔮 Future Improvements
-
-- Improve model performance through hyperparameter tuning.
-- Perform more advanced feature engineering.
-- Explore additional classification algorithms.
-- Improve model interpretability using SHAP.
-- Deploy the application publicly.
-- Develop more advanced customer retention insights.
-
 ## 👨‍💻 Author
 
 **Chheang Daravichea**
