@@ -164,7 +164,7 @@ The application will open in your browser.
 
 **Chheang Daravichea**
 
-Computer Science Student | Data Analytics | Data Science | Machine Learning
+Computer Science Student 
 
 GitHub: [@Chheangdaravichea](https://github.com/Chheangdaravichea)
 
