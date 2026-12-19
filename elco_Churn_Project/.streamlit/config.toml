@@ -1,29 +1,27 @@
-# ChurnIQ | Executive Telco Analytics Theme
-# Native Streamlit configuration (colors, typography, borders, chart palettes, spacing)
+# ChurnIQ | Light executive analytics theme
 
 [client]
 toolbarMode = "minimal"
 
 [theme]
-base = "dark"
-primaryColor = "#0284C7"
-backgroundColor = "#070D19"
-secondaryBackgroundColor = "#0F1A2E"
-codeBackgroundColor = "#132138"
-textColor = "#EDF2F7"
-linkColor = "#38BDF8"
-borderColor = "#1E3250"
-codeTextColor = "#CBD5E1"
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAFC"
+codeBackgroundColor = "#F1F5F9"
+textColor = "#172B4D"
+linkColor = "#1D4ED8"
+borderColor = "#E2E8F0"
+codeTextColor = "#334155"
 showWidgetBorder = true
 showSidebarBorder = true
-baseRadius = "0.75rem"
-buttonRadius = "0.5rem"
+baseRadius = "0.6rem"
+buttonRadius = "0.55rem"
 linkUnderline = false
 
-# Typography
-font = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
-codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+font = "sans serif"
+headingFont = "sans serif"
+codeFont = "monospace"
 baseFontSize = 14
 baseFontWeight = 400
 codeFontSize = "13px"
@@ -32,54 +30,50 @@ headingFontWeights = [700, 700, 600, 600, 500, 500]
 metricValueFontSize = "1.75rem"
 metricValueFontWeight = 700
 
-# Page spacing
-paddingTop = "1.25rem"
+paddingTop = "1.75rem"
 paddingBottom = "2.5rem"
 
-# Semantic palette
-greenColor = "#34D399"
-redColor = "#FB7185"
-yellowColor = "#FBBF24"
-orangeColor = "#FB923C"
-blueColor = "#38BDF8"
-violetColor = "#A78BFA"
-grayColor = "#94A3B8"
+greenColor = "#14B8A6"
+redColor = "#EF6A5B"
+yellowColor = "#F59E0B"
+orangeColor = "#F59E0B"
+blueColor = "#2563EB"
+violetColor = "#7657C8"
+grayColor = "#64748B"
 
-# Chart palettes
 chartCategoricalColors = [
-    "#38BDF8",
-    "#FB7185",
-    "#34D399",
-    "#A78BFA",
-    "#FBBF24",
-    "#60A5FA",
-    "#94A3B8",
+    "#2563EB",
+    "#EF6A5B",
+    "#14B8A6",
+    "#F59E0B",
+    "#64748B",
+    "#3B82F6",
+    "#64748B",
 ]
 chartSequentialColors = [
-    "#0C1B33",
-    "#10284A",
-    "#143866",
-    "#0369A1",
-    "#0284C7",
-    "#0EA5E9",
-    "#38BDF8",
-    "#A78BFA",
-    "#F472B6",
-    "#FB7185",
+    "#EFF6FF",
+    "#DBEAFE",
+    "#BFDBFE",
+    "#93C5FD",
+    "#60A5FA",
+    "#3B82F6",
+    "#2563EB",
+    "#1D4ED8",
+    "#1E40AF",
+    "#1E3A8A",
 ]
 
-# Dataframe chrome
-dataframeBorderColor = "#1E3250"
-dataframeHeaderBackgroundColor = "#132138"
-dataframeHeaderTextColor = "#EDF2F7"
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+dataframeHeaderTextColor = "#172B4D"
 
 [theme.sidebar]
-backgroundColor = "#0A1221"
-secondaryBackgroundColor = "#132138"
-codeBackgroundColor = "#132138"
-textColor = "#EDF2F7"
-borderColor = "#1E3250"
-primaryColor = "#0284C7"
-linkColor = "#38BDF8"
-paddingTop = "0.75rem"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+codeBackgroundColor = "#F1F5F9"
+textColor = "#172B4D"
+borderColor = "#E2E8F0"
+primaryColor = "#2563EB"
+linkColor = "#1D4ED8"
+paddingTop = "1rem"
 paddingBottom = "1.5rem"

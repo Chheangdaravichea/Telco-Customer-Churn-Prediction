@@ -94,14 +94,17 @@ The models were evaluated on the test dataset using:
 
 The project includes an interactive Streamlit application called **ChurnIQ**.
 
-Dashboard features:
+Dashboard pages:
 
-- Customer churn prediction.
-- Interactive filtering.
-- Customer segmentation.
-- Churn-related KPI cards.
-- Data visualization using Plotly.
-- Customer behavior analysis.
+- **Executive Overview:** customer and churn KPIs, customer-status distribution, contract and tenure churn rates, and monthly charges at risk.
+- **Customer Segmentation:** churn-rate comparisons across contract, tenure, demographics, partner/dependent status, internet service, and payment method; includes the customer explorer and export.
+- **Churn Drivers & Service Analysis:** add-on services, payment, contract, monthly-charge quartiles, customer bill distributions, contract/service heatmap, and aggregated model feature importance.
+- **Revenue & Retention Insights:** filter-aware recurring-charge estimates, churn-related revenue exposure by segment, and data-derived retention opportunities.
+- **Churn Prediction:** an explicit-submit customer form using the existing trained preprocessing and prediction pipeline.
+
+Contract, service, demographic, tenure, and monthly-charge filters update the four analytics pages. They do not affect individual model predictions.
+
+The dataset is a customer snapshot without a date field, so the dashboard does not present historical churn trends. Monthly revenue at risk is calculated as the sum of monthly charges for customers marked as churned; it is a snapshot exposure estimate, not realized future revenue or a forecast. Segment findings describe associations, not causes.
 
 ## 🛠️ Technologies Used
 
@@ -148,7 +151,7 @@ cd Telco-Customer-Churn-Prediction
 ### 3. Install dependencies
 
 ```bash
-pip install streamlit pandas numpy scikit-learn xgboost joblib plotly
+pip install -r requirements.txt
 ```
 
 ### 4. Run the Streamlit application
